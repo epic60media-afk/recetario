@@ -124,3 +124,4 @@ main .ent{margin:56px 0}.cena ol{display:flex;overflow-x:auto;scroll-snap-type:x
 
 @media(min-width:861px) and (max-width:1180px){.ini header nav a{font-size:14.5px}.ini header nav{gap:10px}.ini .lo{font-size:29px}}
 @media(min-width:861px) and (max-width:1100px){.he{height:auto;min-height:0;background:var(--ol)}.he>img{position:static;height:56vw}.he>div{position:static;padding:40px var(--mg) 52px;max-width:none}.he h1{font-size:56px}}
+@media(min-width:861px){.ini header nav a{text-shadow:0 0 3px #000,0 0 12px #000}}
