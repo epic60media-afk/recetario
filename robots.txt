@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://epic60media-afk.github.io/recetario/sitemap.xml
