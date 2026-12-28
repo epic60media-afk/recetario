@@ -113,7 +113,7 @@ main .ent{margin:56px 0}.cena ol{display:flex;overflow-x:auto;scroll-snap-type:x
 .rh{grid-template-columns:1fr;gap:28px;margin-bottom:52px}.rh .fo{justify-self:start}.rh .fg img{aspect-ratio:4/3}.rh .di{aspect-ratio:16/10}.dt{margin-top:26px;gap:12px}.dt dd{font-size:21px}.intro{font-size:19px}
 .rg{display:block}.in{position:static;max-height:none;overflow:visible;padding:0}.pa{margin-top:56px}.st button{grid-template-columns:50px 1fr;font-size:20px;padding:22px 0}
 .gp{grid-template-columns:1fr 1fr;gap:30px 16px}.gp b{font-size:22px}.gp span{font-size:16px}.gp svg{padding:6px}.hi{display:block}.hi h2{margin-bottom:12px}.av{padding:26px 22px;margin:34px 0}
-.seg dl{grid-template-columns:1fr;gap:18px}.tr{grid-template-columns:1fr 1fr;padding:16px 10px 16px 14px;gap:6px 16px}.tr .p,.tr .a{grid-column:1/3}.tr .a i{display:inline;margin-left:8px}td,th{padding-right:16px;min-width:88px}.t4 table{min-width:600px}.calc output{margin:0;width:100%}.co b{flex-basis:128px}.le li{grid-template-columns:48px 1fr}}
+.seg dl{grid-template-columns:1fr;gap:18px}.tr{grid-template-columns:1fr 1fr;padding:16px 10px 16px 14px;gap:6px 16px}.tr .p,.tr .a{grid-column:1/3}.tr .a i{display:inline;margin-left:8px}.calc output{margin:0;width:100%}.co b{flex-basis:128px}.le li{grid-template-columns:48px 1fr}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,nav,.es,.wk,.sig,.ft,.co-b,footer{display:none!important}.in{position:static;max-height:none}body{background:#fff}}
 .t th:first-child,.t td:first-child{position:sticky;left:0;background:var(--bg)}
@@ -125,3 +125,11 @@ main .ent{margin:56px 0}.cena ol{display:flex;overflow-x:auto;scroll-snap-type:x
 @media(min-width:861px) and (max-width:1180px){.ini header nav a{font-size:14.5px}.ini header nav{gap:10px}.ini .lo{font-size:29px}}
 @media(min-width:861px) and (max-width:1100px){.he{height:auto;min-height:0;background:var(--ol)}.he>img{position:static;height:56vw}.he>div{position:static;padding:40px var(--mg) 52px;max-width:none}.he h1{font-size:56px}}
 @media(min-width:861px){.ini header nav a{text-shadow:0 0 3px #000,0 0 12px #000}}
+/* tablas en el móvil: cada fila, una ficha; las numéricas, un selector de temperatura */
+.gt{display:none}
+@media(max-width:860px){.t{overflow:visible}.t th:first-child,.t td:first-child{position:static}
+.t2 table{table-layout:auto}.t2 td,.t2 th{padding:12px 14px 12px 0;overflow-wrap:break-word}.t2 td:last-child,.t2 th:last-child{padding-right:0}
+.tc table,.tc tbody,.tc tr,.tc td{display:block}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tc tr{border-top:1px solid var(--tx);padding:14px 0 16px}.tc td{border:0;padding:4px 0;display:grid;grid-template-columns:minmax(96px,34%) 1fr;gap:14px;line-height:1.42;overflow-wrap:break-word;min-width:0}.tc td>*{min-width:0}
+.tc td::before{content:attr(data-l);color:var(--su);font-weight:400;font-size:15.5px}.tc td:first-child{display:block;font:400 25px/1.15 var(--ti);padding-bottom:8px}.tc td:first-child::before{content:none}.tc td:empty{display:none}
+.tn{overflow-x:auto}.tn.js{overflow:visible}.tn.js th:not(:first-child):not(.on),.tn.js td:not(:first-child):not(.on){display:none}.tn.js td.on{font:400 23px/1.2 var(--ti)}.gt{display:flex;align-items:baseline;gap:14px;margin:18px 0 -8px;color:var(--su)}.gt select{color:var(--tx);font-size:21px;min-width:120px}}
