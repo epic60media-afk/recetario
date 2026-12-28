@@ -21,4 +21,5 @@ const H=$('.hora');if(H){const d=$('.cd',H),p=n=>String(n).padStart(2,'0'),D=new
 const le=A('[data-l]');if(le.length){let s=[];try{s=JSON.parse(localStorage.lecciones||'[]')}catch{}const P=$('#pro'),v=()=>{const n=le.filter(x=>x.checked).length;P.hidden=!n;P.textContent=`Llevas ${n} de ${le.length} lecciones`};le.forEach(x=>{x.checked=s.includes(x.dataset.l);x.onchange=()=>{try{localStorage.lecciones=JSON.stringify(le.filter(y=>y.checked).map(y=>y.dataset.l))}catch{}v()}});v()}
 
 A('.tn').forEach(t=>{const h=A('thead th',t),l=document.createElement('label'),s=document.createElement('select');l.className='gt';l.textContent='Temperatura del agua';h.slice(1).forEach((x,i)=>s.add(new Option(x.textContent,i+1)));s.value=Math.ceil((h.length-1)/2);l.append(s);t.before(l);t.classList.add('js');const f=()=>A('tr',t).forEach(r=>[...r.children].forEach((x,i)=>x.classList.toggle('on',i==s.value)));s.onchange=f;f()});
+A('[data-cp]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp);b.textContent='Enlace copiado'}catch{prompt('Copia el enlace',b.dataset.cp)}});
 })()

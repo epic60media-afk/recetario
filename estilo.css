@@ -127,9 +127,14 @@ main .ent{margin:56px 0}.cena ol{display:flex;overflow-x:auto;scroll-snap-type:x
 @media(min-width:861px){.ini header nav a{text-shadow:0 0 3px #000,0 0 12px #000}}
 /* tablas en el móvil: cada fila, una ficha; las numéricas, un selector de temperatura */
 .gt{display:none}
-@media(max-width:860px){.t{overflow:visible}.t th:first-child,.t td:first-child{position:static}
+@media screen and (max-width:860px){.t{overflow:visible}.t th:first-child,.t td:first-child{position:static}
 .t2 table{table-layout:auto}.t2 td,.t2 th{padding:12px 14px 12px 0;overflow-wrap:break-word}.t2 td:last-child,.t2 th:last-child{padding-right:0}
 .tc table,.tc tbody,.tc tr,.tc td{display:block}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tc tr{border-top:1px solid var(--tx);padding:14px 0 16px}.tc td{border:0;padding:4px 0;display:grid;grid-template-columns:minmax(96px,34%) 1fr;gap:14px;line-height:1.42;overflow-wrap:break-word;min-width:0}.tc td>*{min-width:0}
 .tc td::before{content:attr(data-l);color:var(--su);font-weight:400;font-size:15.5px}.tc td:first-child{display:block;font:400 25px/1.15 var(--ti);padding-bottom:8px}.tc td:first-child::before{content:none}.tc td:empty{display:none}
 .tn{overflow-x:auto}.tn.js{overflow:visible}.tn.js th:not(:first-child):not(.on),.tn.js td:not(:first-child):not(.on){display:none}.tn.js td.on{font:400 23px/1.2 var(--ti)}.gt{display:flex;align-items:baseline;gap:14px;margin:18px 0 -8px;color:var(--su)}.gt select{color:var(--tx);font-size:21px;min-width:120px}}
+.cmp{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;border-top:1px solid var(--li);padding-top:16px;margin:56px 0 0;max-width:none!important}.cmp a,.cmp button{padding:10px 0;border:0;text-decoration:underline;text-decoration-color:var(--ye);text-decoration-thickness:2px;text-underline-offset:4px}
+.kits{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px;margin:26px 0 20px}.kits section{border-top:1px solid var(--tx);padding-top:16px}.kits h3{font:400 32px/1.1 var(--ti);margin:0 0 8px}.kits ul{list-style:none;padding:0;margin:14px 0}.kits li{border-bottom:1px solid var(--li);margin:0}.kits li a{display:block;padding:11px 0;font-weight:700}
+@media(max-width:860px){.kits{grid-template-columns:1fr}}
+@page{size:A4;margin:16mm}@media print{.cmp,nav.mi,.sal{display:none!important}.menu h1{font-size:44px}.menu h2{font-size:24px;margin:18px 0 6px;break-after:avoid}.menu,.menu table{font-size:10.8pt;line-height:1.36}.menu td,.menu th{padding:6px 12px 6px 0}.menu tr,.menu li{break-inside:avoid}.menu li{margin:3px 0}.menu main{padding:0;max-width:none}.menu a{text-decoration:none}.menu p:has(a[href$=".pdf"]){display:none}.menu .t{overflow:visible;margin:8px 0}}
+@media print{.menu #cu::after{content:"Las recetas completas, en eldegustator.com/menus/cena-para-lucirte";display:block;border-top:1px solid #171816;margin-top:20px;padding-top:10px}}
