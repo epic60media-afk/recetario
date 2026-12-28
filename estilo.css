@@ -103,3 +103,6 @@ nav.mi{margin-bottom:22px}
 @media print{header,nav,.es,.wk,.sig,.ft,.co-b,footer{display:none!important}.in{position:static;max-height:none}body{background:#fff}}
 .t th:first-child,.t td:first-child{position:sticky;left:0;background:var(--bg)}
 .vr{font-weight:700;text-decoration:underline;text-decoration-color:var(--ye);text-decoration-thickness:2px;text-underline-offset:4px}
+.gr{display:flex;flex-wrap:wrap;gap:6px 26px;max-width:none!important;margin-top:26px}.gr a{padding:8px 0;font-weight:700}h2[id]{scroll-margin-top:90px}
+.gp:has(>li:nth-child(4):last-child){grid-template-columns:repeat(4,1fr);gap:28px 22px}
+@media(max-width:860px){.gp:has(>li:nth-child(4):last-child){grid-template-columns:1fr 1fr;gap:30px 16px}.tri a:last-child{grid-column:1/-1}}
