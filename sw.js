@@ -1,5 +1,5 @@
 // Copia sin conexión de la app. Solo se activa al abrir /app/.
-const C='dg-app-c46d133b',FO='dg-fotos',PA='dg-paginas',S=['/app/','/app/app.js?c46d133b','/app/app.css?c46d133b','/app/datos.json','/app/manifest.webmanifest','/app/iconos/180.png','/tipos/caslon.woff2','/tipos/atkinson.woff2','/icono.svg'];
+const C='dg-app-68adaf9f',FO='dg-fotos',PA='dg-paginas',S=['/app/','/app/app.js?68adaf9f','/app/app.css?68adaf9f','/app/datos.json','/app/manifest.webmanifest','/app/iconos/180.png','/tipos/caslon.woff2','/tipos/atkinson.woff2','/icono.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('dg-app-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const mete=(n,q,r)=>{if(r.ok&&r.status===200){const k=r.clone();return caches.open(n).then(c=>c.put(q,k)).catch(()=>{})}};
