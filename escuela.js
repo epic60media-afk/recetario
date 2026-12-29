@@ -22,4 +22,5 @@ const le=A('[data-l]');if(le.length){let s=[];try{s=JSON.parse(localStorage.lecc
 
 A('.tn').forEach(t=>{const h=A('thead th',t),l=document.createElement('label'),s=document.createElement('select');l.className='gt';l.textContent='Temperatura del agua';h.slice(1).forEach((x,i)=>s.add(new Option(x.textContent,i+1)));s.value=Math.ceil((h.length-1)/2);l.append(s);t.before(l);t.classList.add('js');const f=()=>A('tr',t).forEach(r=>[...r.children].forEach((x,i)=>x.classList.toggle('on',i==s.value)));s.onchange=f;f()});
 A('[data-cp]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.cp);b.textContent='Enlace copiado'}catch{prompt('Copia el enlace',b.dataset.cp)}});
+if(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches){const a=document.createElement('a');a.href='/app/';a.className='vapp';a.textContent='‹ Volver a la app';a.onclick=e=>{if(history.length>1&&document.referrer.includes('/app/')){e.preventDefault();history.back()}};document.body.append(a)}
 })()
